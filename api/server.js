@@ -25,9 +25,10 @@ app.get("/", (req, res) => {
     res.json({ msg: "API LADVET online" });
 });
 
-if (process.env.NODE_ENV !== "production") {
-    app.listen(process.env.PORT_APP || 3000, () => {
-        console.log("Online na porta " + (process.env.PORT_APP || 3000));
+if (!process.env.VERCEL) {
+    const port = process.env.PORT || process.env.PORT_APP || 3000;
+    app.listen(port, () => {
+        console.log("Online na porta " + port);
     });
 }
 

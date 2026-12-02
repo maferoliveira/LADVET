@@ -1,12 +1,13 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
-    -webkit-font-smoothing:antialiased;
-    -moz-osx-font-smoothing:grayscale;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 body {
@@ -15,7 +16,6 @@ body {
     color: #333;
     padding-bottom: 50px;
 }
-
 
 /* CABEÇALHO */
 
@@ -31,7 +31,6 @@ body {
 .logo {
     width: 150px;
 }
-
 
 /* BOTÃO VOLTAR */
 
@@ -62,17 +61,14 @@ body {
     transform: none;
 }
 
-
 /* CONTAINER */
 
 .container {
     width: 100%;
     display: flex;
     justify-content: center;
-
     margin-top: 10px;
 }
-
 
 /* CARD */
 
@@ -83,24 +79,21 @@ body {
     background: #cf8f8f;
 
     border-radius: 20px;
-
     padding: 30px 35px 35px;
 
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-
 /* TÍTULO */
 
 .card h1 {
-    color: #171717;
+    color: #7d5555;
 
     font-size: 30px;
     font-weight: bold;
 
     margin-bottom: 7px;
 }
-
 
 /* TEXTO ABAIXO DO TÍTULO */
 
@@ -113,14 +106,12 @@ body {
     margin-bottom: 22px;
 }
 
-
 /* AVISO SOBRE OS DADOS */
 
 .dados-cadastro {
     background: rgba(255, 255, 255, 0.22);
 
     border-radius: 10px;
-
     padding: 13px 15px;
 
     margin-bottom: 25px;
@@ -133,7 +124,6 @@ body {
     line-height: 1.4;
 }
 
-
 /* FORMULÁRIO */
 
 #formAdocao {
@@ -142,7 +132,6 @@ body {
     padding: 0;
     box-shadow: none;
 }
-
 
 /* LABELS */
 
@@ -157,7 +146,6 @@ body {
     margin-bottom: 7px;
 }
 
-
 /* CAMPOS */
 
 #formAdocao input,
@@ -169,7 +157,6 @@ body {
     border-radius: 10px;
 
     padding: 13px;
-
     margin-bottom: 18px;
 
     font-size: 15px;
@@ -180,17 +167,14 @@ body {
     color: #444;
 }
 
-
 /* TEXTAREA */
 
 #formAdocao textarea {
     height: 105px;
 
     resize: none;
-
     line-height: 1.4;
 }
-
 
 /* FOCO */
 
@@ -200,29 +184,24 @@ body {
     box-shadow: 0 0 0 3px rgba(111, 123, 163, 0.35);
 }
 
-
 /* BOTÕES */
 
 #formAdocao button {
     width: 100%;
-
     height: 52px;
 
     border: none;
     border-radius: 11px;
 
     background: #6f7ba3;
-
     color: white;
 
     font-size: 16px;
     font-weight: bold;
 
     cursor: pointer;
-
     transition: 0.2s;
 }
-
 
 /* BOTÃO ENVIAR */
 
@@ -231,13 +210,11 @@ body {
     margin-bottom: 8px;
 }
 
-
 /* BOTÃO CANCELAR */
 
 .btn-voltar {
     margin-top: 0;
 }
-
 
 /* HOVER */
 
@@ -245,7 +222,6 @@ body {
     background: #61709d;
     transform: translateY(-1px);
 }
-
 
 /* CELULAR */
 
@@ -277,7 +253,6 @@ body {
         max-width: 94%;
 
         padding: 25px 22px 28px;
-
         border-radius: 18px;
     }
 
