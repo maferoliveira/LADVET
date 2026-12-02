@@ -78,10 +78,10 @@ const login = async (req, res) => {
         });
 
     } catch (error) {
-        console.error(error);
+        console.error("Erro no login:", error);
 
         return res.status(500).json({
-            msg: "Internal server error."
+            msg: "Erro ao realizar login."
         });
     }
 };
@@ -668,7 +668,7 @@ const completarCadastroGoogle = async (req, res) => {
 
                 validado: tipoUsuario === "ADOTANTE" ||
                     (tipoUsuario === "CLINICA" &&
-                    codigoValidacao.trim() === process.env.CRMV_DEMO_CODE?.trim())
+                        codigoValidacao.trim() === process.env.CRMV_DEMO_CODE?.trim())
             }
         });
 
